@@ -69,12 +69,12 @@ if __name__ == "__main__":
 
             if os.path.isfile(f"recovered/{file}.skip"):
                 if not quiet & QUIET_SKIPS:
-                    print(f"skipping (presumedly) erroneous file {file} ({file_num}/{num_files})")
+                    print(f"skipping (presumably) erroneous file {file} ({file_num}/{num_files})")
                 continue
 
             if os.path.isfile(f"recovered/{file}") and os.path.getsize(f"recovered/{file}") == os.path.getsize(merge_files[0]):
                 if not quiet & QUIET_SKIPS:
-                    print(f"skipping (presumedly) already recovered file {file} ({file_num}/{num_files})")
+                    print(f"skipping (presumably) already recovered file {file} ({file_num}/{num_files})")
                 continue
         
             if not quiet & QUIET_STATUS:

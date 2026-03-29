@@ -8,13 +8,13 @@
 
 Files should be in numbered subdirectories.
 
-The `./` before `merge.py` may be omotted if the program is in the `PATH`
+The `./` before `merge.py` may be omitted if the program is in the `PATH`
 environment variable.
 
-## Example
+## Examples
 
 Each of the numbered subdirectories is a copy of the files where each file is
-(presumedly) corrupted at different locations.
+(presumably) corrupted at different locations.
 
 Please note that a minimum of three copies is needed. With only one copy, each
 file just passes through and with two copies, it either passes through or can
@@ -79,8 +79,17 @@ screen.
 
 ## Verbosity
 
-The verbosity of the program can be controled by setting bitflags in the
-`MERGE_QUIET` environment variable. To silence skipped files, this catagory
+The verbosity of the program can be controlled by setting bit-flags in the
+`MERGE_QUIET` environment variable. To silence skipped files, this category
 includes files skips because they do not exist, set `MERGE_QUIET=1`. Status
 update, the per-file ones, and errors can be silenced via setting
 `MERGE_QUIET=2` and `MERGE_QUIET=4` respectively.
+
+## Requirements
+
+- A Unix-like operating system (sorry windows users (but also not sorry, just use WSL))
+- Python3 of some version, I don't feel like figuring out which
+
+---
+
+This program was created and written without the use of AI
